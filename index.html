@@ -1,0 +1,159 @@
+<!doctype html><html><head><meta charset=utf8>
+  <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0A6C8E"><link rel="apple-touch-icon" href="apple-touch-icon.png"><script src="pwa.js" defer></script>
+  <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+  body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}
+  img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head>
+  <body>
+<title>Hogar Azul</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Estilos.css">
+<script src="Funcionesssssss.js" defer></script>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div id="live" class="sr" aria-live="polite" role="status"></div>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="#inicio" aria-label="Hogar Azul, ir al inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--accent)"/><path d="M5 22c4-5 7-5 11 0s7 5 11 0 6-4 8-2" fill="none" stroke="var(--on-accent)" stroke-width="3" stroke-linecap="round"/><path d="M8 29c4-4 7-4 11 0s7 4 11 0 4-3 5-2" fill="none" stroke="var(--on-accent)" stroke-width="3" stroke-linecap="round" opacity=".6"/><circle cx="27" cy="12" r="3.5" fill="var(--on-accent)"/></svg>
+      <span>Hogar Azul</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Secciones">
+      <a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 12 4l9 8M6 10v10h12V10"/></svg>Inicio</a>
+      <a href="#fauna" data-v="fauna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-5 9-6 13-3l5-2-1 5 1 5-5-2c-4 3-10 2-13-3Z"/><circle cx="8" cy="11" r=".8"/></svg>Fauna</a>
+      <a href="#juegos" data-v="juegos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4M15 12h.01M18 14h.01"/></svg>Juegos</a>
+      <a href="#campanas" data-v="campanas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 5h12l-2 4 2 4H5"/></svg>Campañas</a>
+      <a href="#cuenta" data-v="cuenta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span id="who">Cuenta</span></a>
+    </nav>
+    <button class="btn ghost sm" id="a11y-btn" aria-expanded="false" aria-controls="a11y">Accesibilidad</button>
+  </div>
+  <div class="a11y-panel" id="a11y" hidden>
+    <fieldset><legend>Tamaño del texto</legend>
+      <div class="seg" id="size-seg">
+        <button type="button" data-size="0" aria-label="Texto normal">A</button>
+        <button type="button" data-size="1" aria-label="Texto grande" style="font-size:1.2rem">A</button>
+        <button type="button" data-size="2" aria-label="Texto muy grande" style="font-size:1.45rem">A</button>
+      </div>
+    </fieldset>
+    <label class="sw"><input type="checkbox" id="opt-hc"> Alto contraste</label>
+    <label class="sw"><input type="checkbox" id="opt-calm"> Sin movimiento</label>
+    <label class="sw"><input type="checkbox" id="opt-sound"> Sonidos y vibración</label>
+    <p class="muted" style="font-size:.92rem">Todos los juegos usan texto, forma y sonido a la vez, no tienen tiempo límite y se pueden usar con teclado. El botón “Escuchar” lee el contenido en voz alta.</p>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- INICIO -->
+<section class="view" id="v-inicio" aria-labelledby="h-inicio"><div class="wrap">
+  <div class="hero">
+    <div class="hero-txt">
+      <p class="eyebrow">Aprende, juega y cuida el mar</p>
+      <h1 id="h-inicio">Hogar Azul</h1>
+      <p class="lead">El mar es la casa de miles de animales. Conócelos, juega con ellos y organiza una limpieza de playa en tu comunidad.</p>
+      <div class="row"><a class="btn" href="#fauna">Conocer la fauna</a><a class="btn ghost" href="#juegos">Jugar ahora</a></div>
+    </div>
+    <div class="dive" id="dive" role="group" aria-labelledby="dive-t">
+      <p class="k">Desciende al mar</p>
+      <h2 id="dive-t">Zona de luz</h2>
+      <output id="dz-r" for="dz">0 – 200 m</output>
+      <input type="range" id="dz" min="0" max="4" step="1" value="0" aria-label="Profundidad del mar">
+      <div class="ticks" aria-hidden="true"><span>0 m</span><span>200</span><span>1 000</span><span>4 000</span><span>6 000+</span></div>
+      <p id="dz-l"></p>
+      <p><strong>Viven aquí:</strong> <span id="dz-v"></span></p>
+    </div>
+  </div>
+
+  <svg class="wave" viewBox="0 0 400 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14c20-14 40-14 60 0s40 14 60 0 40-14 60 0 40 14 60 0 40-14 60 0 40 14 60 0 40-14 60 0 40 14 60 0 40-14 60 0V28H0Z" fill="currentColor" opacity=".35"/></svg>
+
+  <div class="sec-h"><p class="eyebrow">Por qué cuidarlo</p><h2>Cuatro datos que cambian la forma de ver el mar</h2></div>
+  <div class="facts">
+    <div class="card"><p class="fact-n">71 %</p><p>del planeta está cubierto por el mar.</p></div>
+    <div class="card"><p class="fact-n">½</p><p>del oxígeno que respiramos lo produce el océano, sobre todo el fitoplancton.</p></div>
+    <div class="card"><p class="fact-n">8 millones</p><p>de toneladas de plástico llegan al mar cada año (estimación).</p></div>
+    <div class="card"><p class="fact-n">25 – 30 %</p><p>del dióxido de carbono que emitimos lo absorbe el océano.</p></div>
+  </div>
+
+  <div class="sec-h"><p class="eyebrow">Qué puedes hacer aquí</p><h2>Cuatro formas de ayudar al mar</h2></div>
+  <div class="grid mods">
+    <a class="card" href="#fauna"><h3>Fauna marina</h3><p>Ocho especies de México y del mundo, con datos cortos, su estado de conservación y cómo protegerlas.</p></a>
+    <a class="card" href="#juegos"><h3>Juegos</h3><p>Memorama, preguntas, separar residuos y un juego de patrones con luz, forma y sonido.</p></a>
+    <a class="card" href="#campanas"><h3>Campañas de limpieza</h3><p>Crea la tarjeta de tu jornada de limpieza de playa, compártela y registra los kilos recogidos.</p></a>
+    <a class="card" href="#cuenta"><h3>Mi cuenta</h3><p>Crea tu perfil para guardar medallas, resultados, tus campañas y una evaluación de antes y después.</p></a>
+  </div>
+</div></section>
+
+<!-- FAUNA -->
+<section class="view" id="v-fauna" aria-labelledby="h-fauna" hidden><div class="wrap">
+  <div class="sec-h"><p class="eyebrow">Fauna marina</p><h1 id="h-fauna" style="font-size:clamp(2rem,6vw,3rem)">Conoce a tus vecinos del mar</h1>
+    <p class="lead">Toca “Ver más” para leer qué las amenaza y qué puedes hacer tú. Toca “Escuchar” si prefieres oírlo.</p></div>
+  <div class="filters" role="group" aria-label="Filtrar especies" id="fa-filters">
+    <button type="button" data-f="all" aria-pressed="true">Todas</button>
+    <button type="button" data-f="peligro" aria-pressed="false">En peligro</button>
+    <button type="button" data-f="otros" aria-pressed="false">Otras</button>
+  </div>
+  <div class="grid" id="fa-grid"></div>
+</div></section>
+
+<!-- JUEGOS -->
+<section class="view" id="v-juegos" aria-labelledby="h-juegos" hidden><div class="wrap">
+  <div class="sec-h"><p class="eyebrow">Juegos</p><h1 id="h-juegos" style="font-size:clamp(2rem,6vw,3rem)">Juega y aprende</h1>
+    <p class="lead">Sin tiempo límite. Cada juego avisa con texto, forma y sonido.</p></div>
+  <div class="grid hub" id="hub">
+    <button type="button" class="card" data-g="memorama"><span class="tag">Memoria visual</span><h3>Memorama del mar</h3><p>Une cada ilustración con su nombre.</p></button>
+    <button type="button" class="card" data-g="quiz"><span class="tag">Preguntas</span><h3>¿Cuánto sabes del mar?</h3><p>Cinco preguntas con tres opciones y explicación.</p></button>
+    <button type="button" class="card" data-g="residuos"><span class="tag">Playa limpia</span><h3>Separa los residuos</h3><p>Decide a dónde va cada objeto que encuentras en la playa.</p></button>
+    <button type="button" class="card" data-g="patron"><span class="tag">Ritmo y atención</span><h3>Patrón de olas</h3><p>Repite la secuencia de formas, colores y sonidos.</p></button>
+    <button type="button" class="card" data-g="rescate"><span class="tag">Acción y limpieza</span><h3>Rescate del océano</h3><p>Mueve a la guardiana, limpia los residuos y alcanza 10 puntos.</p></button>
+  </div>
+  <div id="stage" hidden></div>
+</div></section>
+
+<!-- CAMPAÑAS -->
+<section class="view" id="v-campanas" aria-labelledby="h-camp" hidden><div class="wrap">
+  <div class="sec-h"><p class="eyebrow">Campañas de limpieza</p><h1 id="h-camp" style="font-size:clamp(2rem,6vw,3rem)">Organiza una limpieza de playa</h1>
+    <p class="lead">Llena los datos, crea la tarjeta y copia el mensaje para compartirlo por WhatsApp o redes. Para crear y guardar fichas necesitas un perfil en “Cuenta”. Se guardan en este dispositivo.</p></div>
+  <div class="card" id="camp-gate"><h3>Inicia sesión para crear campañas</h3><p>La ficha guarda quién organiza, los participantes y sus roles, la asistencia y los kilos recogidos por tipo de residuo.</p><div class="row"><a class="btn" href="#cuenta">Ir a Cuenta</a></div></div>
+  <div class="tot" id="camp-tot"></div>
+  <form class="card" id="camp-form" novalidate>
+    <div class="fld full"><label for="c-name">Nombre de la campaña</label><input type="text" id="c-name" value="Limpiemos Playa Norte" autocomplete="off"></div>
+    <div class="fld"><label for="c-beach">Playa</label><input type="text" id="c-beach" value="Playa Norte" autocomplete="off"></div>
+    <div class="fld"><label for="c-state">Estado</label><select id="c-state"></select></div>
+    <div class="fld"><label for="c-date">Fecha</label><input type="date" id="c-date"></div>
+    <div class="fld"><label for="c-time">Hora</label><input type="time" id="c-time" value="08:00"></div>
+    <div class="fld"><label for="c-meet">Punto de encuentro</label><input type="text" id="c-meet" value="Entrada principal de la playa" autocomplete="off"></div>
+    <div class="fld"><label for="c-cap">Cupo de voluntarios</label><input type="number" id="c-cap" min="1" max="500" value="30" inputmode="numeric"></div>
+    <div class="fld full"><label for="c-contact">Contacto (teléfono o red social, opcional)</label><input type="text" id="c-contact" placeholder="Ej. @hogarazul" autocomplete="off"></div>
+    <fieldset class="fld full"><legend>Materiales que se necesitan</legend><div class="checks" id="c-mats"></div></fieldset>
+    <div class="fld full"><p class="err" id="c-err" role="alert"></p><div class="row"><button type="submit" class="btn">Crear tarjeta de campaña</button></div></div>
+  </form>
+  <div class="stack" id="camp-list"></div>
+  <div class="card"><h3>Reglas de seguridad y cuidado</h3>
+    <ul style="margin:.6rem 0 0;padding-left:1.2rem;display:grid;gap:.3rem">
+      <li>Usa guantes y calzado cerrado. El vidrio y los objetos filosos los recogen adultos.</li>
+      <li>No toques ni muevas animales vivos, nidos ni huevos. Avisa a la autoridad ambiental local.</li>
+      <li>Hidrátate, usa gorra y protector solar, y descansa a la sombra.</li>
+      <li>Separa lo recogido: reciclable, orgánico y no reciclable. Pesa y anota los kilos.</li>
+    </ul></div>
+</div></section>
+
+<!-- CUENTA -->
+<section class="view" id="v-cuenta" aria-labelledby="h-cuenta" hidden><div class="wrap">
+  <div class="sec-h"><p class="eyebrow">Mi cuenta</p><h1 id="h-cuenta" style="font-size:clamp(2rem,6vw,3rem)">Tu perfil y tu progreso</h1>
+    <p class="lead" id="acct-lead"></p></div>
+  <div class="stack" id="acct"></div>
+</div></section>
+
+</main>
+
+<footer>
+  <p><strong>Hogar Azul</strong> · Prototipo didáctico de concientización marina.</p>
+  <p>Datos de especies y cifras: UICN (Lista Roja), NOAA, UNESCO, CONANP. Las cifras del océano son estimaciones y pueden variar según la fuente.</p>
+</footer>
+
+
+
+</body></html>
